@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "name": "Catalogo de mods do Block Miner",
+  "name": "Catalogo de mods do Mundora",
   "mods": [
     {
       "id": "blocos_de_cores",
@@ -15,6 +15,27 @@
       "url": "https://raw.githubusercontent.com/Gabriel9536/mygamemods/main/mods/blocos_de_cores-1.0.0.bmmod",
       "sha256": "d1e22cce162d200eeceafa3a776980f9361219bfe2cf2111a70c88dde850b28e",
       "size": 26312,
+      "dependencies": {
+        "blockminer": ">=0.1.0"
+      }
+    },
+    {
+      "id": "calibre",
+      "name": "Calibre",
+      "version": "1.0.0",
+      "description": "Armas de fogo originais em voxel com proporções reais: pistola, revólver, escopeta de bomba, rifle de caça, submetralhadora e carabina. Mira com o botão direito, recuo e dispersão, recarga animada com as duas mãos na arma, munição e carregadores craftáveis, clarão, som e queda de dano. Cada tiro faz barulho.",
+      "authors": [
+        "Equipe Mundora"
+      ],
+      "api": 3,
+      "side": "both",
+      "engine_features": [
+        "firearms@1"
+      ],
+      "audience": "teen",
+      "url": "https://raw.githubusercontent.com/Gabriel9536/mygamemods/main/mods/calibre-1.0.0.bmmod",
+      "sha256": "d0a371725340cc39a26061930fbc0efde3f891af0640b8ccfc6e7f9a00c3397c",
+      "size": 3860523,
       "dependencies": {
         "blockminer": ">=0.1.0"
       }
@@ -95,6 +116,26 @@
       "url": "https://raw.githubusercontent.com/Gabriel9536/mygamemods/main/mods/engenho-1.0.0.bmmod",
       "sha256": "e839d7c40e4732056b1ed233c5c767a3125080bf2380d72de0fea83bd7a8516a",
       "size": 5015516,
+      "dependencies": {
+        "blockminer": ">=0.1.0"
+      }
+    },
+    {
+      "id": "engenho",
+      "name": "Engenho",
+      "version": "1.1.0",
+      "description": "Eixos, engrenagens, rodas d'água, motores e caldeiras a vapor movem mós, trituradores, prensas, batedeiras, ventoinhas, serras, esteiras, funis, bombas e braços robóticos. Canos e tanques levam fluidos. Êmbolos, rolamentos, guinchos e brocas movem engenhocas; vagonetes e trens com estações, sinais e itinerários correm nos trilhos. Encomendas, cofres e painéis. Decoração com pedras, telhas de cobre que oxidam e molduras camaleão; cetro espelhado, lança-legumes, cilindro de ar com escafandro, maletas, esquemas impressos pelo canhão construtor e o Guia Animado (tecla H).",
+      "authors": [
+        "Equipe Mundora"
+      ],
+      "api": 2,
+      "side": "both",
+      "engine_features": [
+        "mechanics@1"
+      ],
+      "url": "https://raw.githubusercontent.com/Gabriel9536/mygamemods/main/mods/engenho-1.1.0.bmmod",
+      "sha256": "7b1f5b001453f2d039a8f4dd6856f82013a50647893dd2d10f4bcf061f5180e9",
+      "size": 11567302,
       "dependencies": {
         "blockminer": ">=0.1.0"
       }

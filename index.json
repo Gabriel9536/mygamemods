@@ -41,6 +41,27 @@
       }
     },
     {
+      "id": "calibre",
+      "name": "Calibre",
+      "version": "1.1.0",
+      "description": "Armas de fogo originais em voxel com proporções reais: pistola, revólver, escopeta de bomba, rifle de caça, submetralhadora e carabina. Mira com o botão direito, recuo e dispersão, recarga animada com as duas mãos na arma, munição e carregadores craftáveis, clarão, som e queda de dano. Cada tiro faz barulho.",
+      "authors": [
+        "Equipe Mundora"
+      ],
+      "api": 3,
+      "side": "both",
+      "engine_features": [
+        "firearms@1"
+      ],
+      "audience": "teen",
+      "url": "https://raw.githubusercontent.com/Gabriel9536/mygamemods/main/mods/calibre-1.1.0.bmmod",
+      "sha256": "3957867b0b05ca467d2ca2e70e055ee769c9fcd5cd1dd4e58fe06653b2f75fca",
+      "size": 4226018,
+      "dependencies": {
+        "blockminer": ">=0.1.0"
+      }
+    },
+    {
       "id": "engenho",
       "name": "Engenho",
       "version": "0.1.0",
@@ -141,6 +162,26 @@
       }
     },
     {
+      "id": "engenho",
+      "name": "Engenho",
+      "version": "1.2.0",
+      "description": "Eixos, engrenagens, rodas d'água, motores e caldeiras a vapor movem mós, trituradores, prensas, batedeiras, ventoinhas, serras, esteiras, funis, bombas e braços robóticos. Canos e tanques levam fluidos. Êmbolos, rolamentos, guinchos e brocas movem engenhocas; vagonetes e trens com estações, sinais e itinerários correm nos trilhos. Encomendas, cofres e painéis. Decoração com pedras, telhas de cobre que oxidam e molduras camaleão; cetro espelhado, lança-legumes, cilindro de ar com escafandro, maletas, esquemas impressos pelo canhão construtor e o Guia Animado (tecla H).",
+      "authors": [
+        "Equipe Mundora"
+      ],
+      "api": 2,
+      "side": "both",
+      "engine_features": [
+        "mechanics@1"
+      ],
+      "url": "https://raw.githubusercontent.com/Gabriel9536/mygamemods/main/mods/engenho-1.2.0.bmmod",
+      "sha256": "d633f17d692d1f7179ec963591da542d9368bf67b07b1420f2ea89abce0ef143",
+      "size": 11495452,
+      "dependencies": {
+        "blockminer": ">=0.1.0"
+      }
+    },
+    {
       "id": "lanternas",
       "name": "Lanternas",
       "version": "1.1.0",
@@ -153,6 +194,48 @@
       "url": "https://raw.githubusercontent.com/Gabriel9536/mygamemods/main/mods/lanternas-1.1.0.bmmod",
       "sha256": "6165a049ab89c3acc175f49f178b54b48170866df43681aaad635a1a7857d680",
       "size": 13730,
+      "dependencies": {
+        "blockminer": ">=0.1.0"
+      }
+    },
+    {
+      "id": "minigames",
+      "name": "Minigames",
+      "version": "0.1.0",
+      "description": "Servidor de minijogos num mundo vazio: lobby flutuante, Sky Wars (2 a 8 jogadores, ilhas com baús) e Build Battle (2 a 12 jogadores, tema votado), com moedas, estatísticas, ranking e jaulas coloridas.",
+      "authors": [
+        "Equipe Mundora"
+      ],
+      "api": 3,
+      "side": "both",
+      "engine_features": [
+        "script@1",
+        "dialog@1"
+      ],
+      "url": "https://raw.githubusercontent.com/Gabriel9536/mygamemods/main/mods/minigames-0.1.0.bmmod",
+      "sha256": "e419932e7bdf079fa3165b015bd4ed12515b36f6349fe56659430c34c93b73ef",
+      "size": 109065,
+      "dependencies": {
+        "blockminer": ">=0.1.0"
+      }
+    },
+    {
+      "id": "rankup",
+      "name": "RankUP",
+      "version": "0.1.0",
+      "description": "Servidor de RankUP: minas que se resetam, venda, dinheiro, 15 ranks, placar e tags num mundo vazio.",
+      "authors": [
+        "Equipe Mundora"
+      ],
+      "api": 3,
+      "side": "both",
+      "engine_features": [
+        "script@1",
+        "dialog@1"
+      ],
+      "url": "https://raw.githubusercontent.com/Gabriel9536/mygamemods/main/mods/rankup-0.1.0.bmmod",
+      "sha256": "af31f24c29182c9cc7291bd7bc863335ed1b4b81034d5dcf281c3ad106a5853c",
+      "size": 96239,
       "dependencies": {
         "blockminer": ">=0.1.0"
       }

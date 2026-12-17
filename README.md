@@ -9,9 +9,11 @@ O índice é **assinado** (Ed25519, `index.json.sig`): o jogo só mostra o catá
 | Mod | Versão | O que faz |
 |---|---|---|
 | Blocos de Cores | 1.0.0 | Azulejos esmaltados em 8 cores, com lajes e escadas |
-| Calibre | 1.0.0 | Armas de fogo (pistola, revólver, submetralhadora, carabina, escopeta de bomba e fuzil de caça) com recarga, mira, recuo, estojos e sons de gravações reais (CC0 / CC BY, créditos dentro do mod). Não aparece para contas de criança |
-| Engenho | 1.1.0 | Máquinas movidas a rotação no estilo Create: eixos, engrenagens, motores, processamento (mó, trituradores, prensa, batedeira, ventoinha), logística (funis, esteiras, braço robótico, filtros), fluidos, engenhocas móveis (pistões, rolamentos, elevadores), trens e trilhos, ferramentas e armaduras; com guia ilustrado no jogo. 1.1.0: sons de gravações reais (CC0 / CC BY, créditos dentro do mod) e legendas |
+| Calibre | 1.1.0 | Armas de fogo (pistola, revólver, submetralhadora, carabina, escopeta de bomba e fuzil de caça) com recarga, mira, recuo, estojos e sons de gravações reais (CC0 / CC BY, créditos dentro do mod). Não aparece para contas de criança. 1.1.0: acabamentos (skins) das armas, kits de pintura, estilhaço do vidro no quadro do tiro e legendas próprias |
+| Engenho | 1.2.0 | Máquinas movidas a rotação no estilo Create: eixos, engrenagens, motores, processamento (mó, trituradores, prensa, batedeira, ventoinha), logística (funis, esteiras, braço robótico, filtros), fluidos, engenhocas móveis (pistões, rolamentos, elevadores), trens e trilhos, ferramentas e armaduras; com guia ilustrado no jogo. 1.1.0: sons de gravações reais (CC0 / CC BY, créditos dentro do mod) e legendas. 1.2.0: cliques de ajuste com som próprio, buzina do trem e laços de som revistos |
 | Lanternas | 1.1.0 | Lanterna de papel e luminária de vidro fosco (luz 15) |
+| Minigames | 0.1.0 | Servidor de minijogos num mundo vazio: lobby, Sky Wars (2 a 8 jogadores) e Build Battle (2 a 12), com moedas, estatísticas e ranking |
+| RankUP | 0.1.0 | Servidor de RankUP: minas que se resetam, venda, dinheiro, 15 ranks, placar e tags num mundo vazio |
 
 ## Como publicar um mod novo ou uma versão nova
 

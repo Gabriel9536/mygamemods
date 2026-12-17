@@ -2,5 +2,5 @@
   "format": 1,
   "algorithm": "ed25519",
   "key_id": "cd9ee2ceaba681f0",
-  "signature": "f5b1ff6a379f1a682a0b700db8b15e1821ff78916a9aeb4b984a36e192c41b242dd606d6da623d4cfda7d62b6aa16a6ddaa8bad9d9c756bebec5ebd237cf930a"
+  "signature": "ade8a69f865cfc6de6094a5d63af438336a7b69e78b8f829e9175a124b0dc62ee4a74791853cf36905ae3b8f0b180e8cd1eff12ae4172ebf8b6e2570d26a8e00"
 }
